@@ -17,7 +17,7 @@ Since this is a custom extension, you'll need to load it manually into Chrome:
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repo-url>
+    git clone https://github.com/Koushik-Personal/devread-ai.git
     cd devread-ai
     ```
 
